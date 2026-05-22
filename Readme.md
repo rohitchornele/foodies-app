@@ -93,6 +93,27 @@ Guest Login
 
 ---
 
-## 👨‍💻 Author
+## App Screenshots
 
-### Rohit Chornele
+### Bottom Navigation Screens
+
+![alt text](assets/home-screen.jpg)  
+
+![alt text](assets/search-screen.jpg)
+
+![alt text](assets/my-orders-screen.jpg)       
+
+ ![alt text](assets/profile-screen.jpg)
+
+
+### Screens mounted with stack navigation on Home screen
+
+ ![alt text](assets/details-screen.jpg)
+
+![alt text](assets/cart-screen.jpg)       
+
+### Screens mounted with Drawer Navigation 
+
+![alt text](assets/drawer-navigation.jpg)
+
+![alt text](assets/settings-screen.jpg)
